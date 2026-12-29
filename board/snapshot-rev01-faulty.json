@@ -1,0 +1,609 @@
+{
+  "project": {
+    "name": "typec-env-monitor-rev0.1-faulty"
+  },
+  "schematic_components": [
+    {
+      "designator": "J1",
+      "value": "USB Type-C 16P",
+      "footprint": "USB-C-16P-SMD",
+      "lcsc": "待核实[USB Type-C 16P/USB-C-16P-SMD]",
+      "pins": [
+        {
+          "name": "VBUS",
+          "net": "VBUS"
+        },
+        {
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "name": "CC1",
+          "net": "CC1"
+        },
+        {
+          "name": "CC2",
+          "net": "CC2"
+        },
+        {
+          "name": "D+",
+          "net": "USB_DP"
+        },
+        {
+          "name": "D-",
+          "net": "USB_DM"
+        },
+        {
+          "name": "SHIELD",
+          "net": "GND"
+        },
+        {
+          "name": "TX",
+          "net": "TX_ONLY"
+        }
+      ]
+    },
+    {
+      "designator": "U1",
+      "value": "ESP32-C3-MINI-1-N4",
+      "footprint": "ESP32-C3-MINI-1",
+      "lcsc": "待核实[ESP32-C3-MINI-1-N4/ESP32-C3-MINI-1]",
+      "pins": [
+        {
+          "name": "3V3",
+          "net": "3V3"
+        },
+        {
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "name": "EN",
+          "net": "EN"
+        },
+        {
+          "name": "GPIO9",
+          "net": "BOOT"
+        },
+        {
+          "name": "GPIO18",
+          "net": "USB_DM"
+        },
+        {
+          "name": "GPIO19",
+          "net": "USB_DP"
+        },
+        {
+          "name": "GPIO4",
+          "net": "SDA"
+        },
+        {
+          "name": "GPIO5",
+          "net": "SCL"
+        },
+        {
+          "name": "GPIO6",
+          "net": "LED_GPIO"
+        }
+      ]
+    },
+    {
+      "designator": "U2",
+      "value": "ME6211C33M5G",
+      "footprint": "SOT-223",
+      "lcsc": "待核实[ME6211C33M5G/SOT-23-5]",
+      "pins": [
+        {
+          "name": "VIN",
+          "net": "VBUS"
+        },
+        {
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "name": "EN",
+          "net": "VBUS"
+        },
+        {
+          "name": "VOUT",
+          "net": "3V3"
+        }
+      ]
+    },
+    {
+      "designator": "U3",
+      "value": "AHT20",
+      "footprint": "AHT20-DFN",
+      "lcsc": "",
+      "pins": [
+        {
+          "name": "VDD",
+          "net": "3V3_AHT"
+        },
+        {
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "name": "SDA",
+          "net": "SDA"
+        },
+        {
+          "name": "SCL",
+          "net": "SCL"
+        }
+      ]
+    },
+    {
+      "designator": "R1",
+      "value": "5.1k",
+      "footprint": "0603",
+      "lcsc": "",
+      "pins": [
+        {
+          "name": "1",
+          "net": "CC1"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "R2",
+      "value": "5.1k",
+      "footprint": "0603",
+      "lcsc": "",
+      "pins": [
+        {
+          "name": "1",
+          "net": "CC2"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "R3",
+      "value": "4.7k",
+      "footprint": "0603",
+      "lcsc": "待核实[4.7k/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "SDA"
+        }
+      ]
+    },
+    {
+      "designator": "R4",
+      "value": "4.7k",
+      "footprint": "0603",
+      "lcsc": "待核实[4.7k/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "SCL"
+        }
+      ]
+    },
+    {
+      "designator": "R5",
+      "value": "10k",
+      "footprint": "0603",
+      "lcsc": "待核实[10k/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "EN"
+        }
+      ]
+    },
+    {
+      "designator": "R6",
+      "value": "10k",
+      "footprint": "0603",
+      "lcsc": "待核实[10k/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "BOOT"
+        }
+      ]
+    },
+    {
+      "designator": "R7",
+      "value": "470R",
+      "footprint": "0603",
+      "lcsc": "待核实[470R/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "LED_GPIO"
+        },
+        {
+          "name": "2",
+          "net": "LED_A"
+        }
+      ]
+    },
+    {
+      "designator": "D1",
+      "value": "LED-GREEN",
+      "footprint": "0603",
+      "lcsc": "待核实[LED-GREEN/0603]",
+      "pins": [
+        {
+          "name": "A",
+          "net": "LED_A"
+        },
+        {
+          "name": "K",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C1",
+      "value": "10uF",
+      "footprint": "0805",
+      "lcsc": "待核实[10uF/0805]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "VBUS"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C2",
+      "value": "1uF",
+      "footprint": "0603",
+      "lcsc": "待核实[1uF/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "VBUS"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C3",
+      "value": "10uF",
+      "footprint": "0805",
+      "lcsc": "待核实[10uF/0805]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C4",
+      "value": "100nF",
+      "footprint": "0603",
+      "lcsc": "待核实[100nF/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C5",
+      "value": "",
+      "footprint": "0603",
+      "lcsc": "",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C6",
+      "value": "1uF",
+      "footprint": "0603",
+      "lcsc": "待核实[1uF/0603]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "EN"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "SW1",
+      "value": "TACT-SMD",
+      "footprint": "TACT-4x3-SMD",
+      "lcsc": "待核实[TACT-SMD/TACT-4x3-SMD]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "EN"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "SW2",
+      "value": "TACT-SMD",
+      "footprint": "TACT-4x3-SMD",
+      "lcsc": "待核实[TACT-SMD/TACT-4x3-SMD]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "BOOT"
+        },
+        {
+          "name": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "R3",
+      "value": "4.7k",
+      "footprint": "0805",
+      "lcsc": "待核实[4.7k/0805]",
+      "pins": [
+        {
+          "name": "1",
+          "net": "3V3"
+        },
+        {
+          "name": "2",
+          "net": "SDA"
+        }
+      ]
+    }
+  ],
+  "pcb_components": [
+    {
+      "designator": "J1",
+      "footprint": "USB-C-16P-SMD"
+    },
+    {
+      "designator": "U1",
+      "footprint": "ESP32-C3-MINI-1"
+    },
+    {
+      "designator": "U2",
+      "footprint": "SOT-23-5"
+    },
+    {
+      "designator": "U3",
+      "footprint": "AHT20-DFN"
+    },
+    {
+      "designator": "R1",
+      "footprint": "0603"
+    },
+    {
+      "designator": "R2",
+      "footprint": "0603"
+    },
+    {
+      "designator": "R3",
+      "footprint": "0603"
+    },
+    {
+      "designator": "R4",
+      "footprint": "0603"
+    },
+    {
+      "designator": "R5",
+      "footprint": "0603"
+    },
+    {
+      "designator": "R6",
+      "footprint": "0603"
+    },
+    {
+      "designator": "R7",
+      "footprint": "0603"
+    },
+    {
+      "designator": "D1",
+      "footprint": "0603"
+    },
+    {
+      "designator": "C1",
+      "footprint": "0805"
+    },
+    {
+      "designator": "C2",
+      "footprint": "0603"
+    },
+    {
+      "designator": "C3",
+      "footprint": "0805"
+    },
+    {
+      "designator": "C4",
+      "footprint": "0603"
+    },
+    {
+      "designator": "C5",
+      "footprint": "0603"
+    },
+    {
+      "designator": "C6",
+      "footprint": "0603"
+    },
+    {
+      "designator": "SW1",
+      "footprint": "TACT-4x3-SMD"
+    },
+    {
+      "designator": "LOGO1",
+      "footprint": "LOGO-QR"
+    }
+  ],
+  "bom": [
+    {
+      "designator": "J1",
+      "footprint": "USB-C-16P-SMD",
+      "lcsc": "待核实[USB Type-C 16P/USB-C-16P-SMD]"
+    },
+    {
+      "designator": "U1",
+      "footprint": "ESP32-C3-MINI-1",
+      "lcsc": "待核实[ESP32-C3-MINI-1-N4/ESP32-C3-MINI-1]"
+    },
+    {
+      "designator": "U2",
+      "footprint": "SOT-23-5",
+      "lcsc": "待核实[ME6211C33M5G/SOT-23-5]"
+    },
+    {
+      "designator": "U3",
+      "footprint": "AHT20-DFN",
+      "lcsc": ""
+    },
+    {
+      "designator": "R1",
+      "footprint": "0603",
+      "lcsc": ""
+    },
+    {
+      "designator": "R2",
+      "footprint": "0603",
+      "lcsc": ""
+    },
+    {
+      "designator": "R3",
+      "footprint": "0603",
+      "lcsc": "待核实[4.7k/0603]"
+    },
+    {
+      "designator": "R4",
+      "footprint": "0603",
+      "lcsc": "待核实[4.7k/0603]"
+    },
+    {
+      "designator": "R5",
+      "footprint": "0603",
+      "lcsc": "待核实[10k/0603]"
+    },
+    {
+      "designator": "R6",
+      "footprint": "0603",
+      "lcsc": "待核实[10k/0603]"
+    },
+    {
+      "designator": "R7",
+      "footprint": "0603",
+      "lcsc": "待核实[470R/0603]"
+    },
+    {
+      "designator": "D1",
+      "footprint": "0603",
+      "lcsc": "待核实[LED-GREEN/0603]"
+    },
+    {
+      "designator": "C1",
+      "footprint": "0805",
+      "lcsc": "待核实[10uF/0805]"
+    },
+    {
+      "designator": "C2",
+      "footprint": "0603",
+      "lcsc": "待核实[1uF/0603]"
+    },
+    {
+      "designator": "C3",
+      "footprint": "0805",
+      "lcsc": "待核实[10uF/0805]"
+    },
+    {
+      "designator": "C4",
+      "footprint": "0603",
+      "lcsc": "待核实[100nF/0603]"
+    },
+    {
+      "designator": "C5",
+      "footprint": "0603",
+      "lcsc": ""
+    },
+    {
+      "designator": "C6",
+      "footprint": "0603",
+      "lcsc": "待核实[1uF/0603]"
+    },
+    {
+      "designator": "SW1",
+      "footprint": "TACT-4x3-SMD",
+      "lcsc": "待核实[TACT-SMD/TACT-4x3-SMD]"
+    },
+    {
+      "designator": "SW2",
+      "footprint": "TACT-4x3-SMD",
+      "lcsc": "待核实[TACT-SMD/TACT-4x3-SMD]"
+    }
+  ],
+  "drc": {
+    "schematic": [
+      {
+        "severity": "warning",
+        "message": "Unconnected pin: U1.GPIO7 (seeded, Rev0.1)"
+      }
+    ],
+    "pcb": [
+      {
+        "severity": "error",
+        "message": "Clearance violation: USB_DP to GND pour 0.08mm < 0.15mm (seeded, Rev0.1)"
+      }
+    ]
+  }
+}
