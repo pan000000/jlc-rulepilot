@@ -9,7 +9,7 @@
 不写回真实工程。
 
 真实状态（不夸大）：原生嘉立创 EDA DRC 尚未接通，报告中的 DRC 项来自
-快照内字段；尚无真实工程闭环与演示视频，详见 `docs/目标验收表.md`。
+快照内字段；尚无真实工程闭环与演示视频，详见 [目标验收表](docs/目标验收表.md)。
 
 ## 安装
 
@@ -40,7 +40,7 @@ PYTHONPATH=src:. python3 -m boardlint.cli examples/case3-power-and-drc.json
 - `rulepilot.py` / `realboard.py` — 配置合并、修复计划、真实板静态检查
 - `tests/` — 131 个单元测试（含反例回归）
 - `examples/` — 4 个合成案例（合成数据，不代表真实检出率）
-- `docs/目标验收表.md` — 对照赛事交付要求的目标验收表
+- [目标验收表](docs/目标验收表.md) — 对照赛事交付要求的目标验收表
 
 ## 限制
 
